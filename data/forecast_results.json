@@ -1,359 +1,119 @@
 {
     "history": [
         {
-            "timestamp": "2026-12-18T00:00:00+02:00",
-            "real_price": 94.1225,
-            "pred_price": 80.7513427734375
-        },
-        {
-            "timestamp": "2026-12-18T01:00:00+02:00",
-            "real_price": 95.2375,
-            "pred_price": 86.3658218383789
-        },
-        {
-            "timestamp": "2026-12-18T02:00:00+02:00",
-            "real_price": 72.3625,
-            "pred_price": 81.89813232421875
-        },
-        {
-            "timestamp": "2026-12-18T03:00:00+02:00",
-            "real_price": 61.394999999999996,
-            "pred_price": 86.46541595458984
-        },
-        {
-            "timestamp": "2026-12-18T04:00:00+02:00",
-            "real_price": 61.2675,
-            "pred_price": 85.55799102783203
-        },
-        {
-            "timestamp": "2026-12-18T05:00:00+02:00",
-            "real_price": 61.4575,
-            "pred_price": 93.15048217773438
-        },
-        {
-            "timestamp": "2026-12-18T06:00:00+02:00",
-            "real_price": 70.0,
-            "pred_price": 105.85770416259766
-        },
-        {
-            "timestamp": "2026-12-18T07:00:00+02:00",
-            "real_price": 83.7,
-            "pred_price": 118.83122253417969
-        },
-        {
-            "timestamp": "2026-12-18T08:00:00+02:00",
-            "real_price": 93.0425,
-            "pred_price": 122.48888397216797
-        },
-        {
-            "timestamp": "2026-12-18T09:00:00+02:00",
-            "real_price": 108.0225,
-            "pred_price": 111.42996978759766
-        },
-        {
-            "timestamp": "2026-12-18T10:00:00+02:00",
-            "real_price": 91.0425,
-            "pred_price": 86.62969207763672
-        },
-        {
-            "timestamp": "2026-12-18T11:00:00+02:00",
-            "real_price": 82.62,
-            "pred_price": 80.90614318847656
-        },
-        {
-            "timestamp": "2026-12-18T12:00:00+02:00",
-            "real_price": 76.495,
-            "pred_price": 79.76380920410156
-        },
-        {
-            "timestamp": "2026-12-18T13:00:00+02:00",
-            "real_price": 63.230000000000004,
-            "pred_price": 70.46544647216797
-        },
-        {
-            "timestamp": "2026-12-18T14:00:00+02:00",
-            "real_price": 60.667500000000004,
-            "pred_price": 67.3350601196289
-        },
-        {
-            "timestamp": "2026-12-18T15:00:00+02:00",
-            "real_price": 66.92500000000001,
-            "pred_price": 83.90675354003906
-        },
-        {
-            "timestamp": "2026-12-18T16:00:00+02:00",
-            "real_price": 69.5425,
-            "pred_price": 72.37244415283203
-        },
-        {
-            "timestamp": "2026-12-18T17:00:00+02:00",
-            "real_price": 65.0,
-            "pred_price": 85.07357025146484
-        },
-        {
-            "timestamp": "2026-12-18T18:00:00+02:00",
-            "real_price": 58.715,
-            "pred_price": 74.42991638183594
-        },
-        {
-            "timestamp": "2026-12-18T19:00:00+02:00",
-            "real_price": 53.6125,
-            "pred_price": 75.5350570678711
-        },
-        {
-            "timestamp": "2026-12-18T20:00:00+02:00",
-            "real_price": 43.845,
-            "pred_price": 71.01017761230469
-        },
-        {
-            "timestamp": "2026-12-18T21:00:00+02:00",
-            "real_price": 31.1175,
-            "pred_price": 52.929771423339844
-        },
-        {
-            "timestamp": "2026-12-18T22:00:00+02:00",
-            "real_price": 31.655,
-            "pred_price": 62.19123077392578
-        },
-        {
-            "timestamp": "2026-12-18T23:00:00+02:00",
-            "real_price": 26.7675,
-            "pred_price": 37.26115036010742
-        },
-        {
-            "timestamp": "2026-12-19T00:00:00+02:00",
-            "real_price": 21.52,
-            "pred_price": 12.495107650756836
-        },
-        {
-            "timestamp": "2026-12-19T01:00:00+02:00",
-            "real_price": 23.0075,
-            "pred_price": 11.376728057861328
-        },
-        {
-            "timestamp": "2026-12-19T02:00:00+02:00",
-            "real_price": 18.990000000000002,
-            "pred_price": 8.867669105529785
-        },
-        {
-            "timestamp": "2026-12-19T03:00:00+02:00",
-            "real_price": 18.0225,
-            "pred_price": 7.150149822235107
-        },
-        {
-            "timestamp": "2026-12-19T04:00:00+02:00",
-            "real_price": 16.99,
-            "pred_price": 7.473348140716553
-        },
-        {
-            "timestamp": "2026-12-19T05:00:00+02:00",
-            "real_price": 18.77,
-            "pred_price": 8.626163482666016
-        },
-        {
-            "timestamp": "2026-12-19T06:00:00+02:00",
-            "real_price": 19.0175,
-            "pred_price": 6.893365383148193
-        },
-        {
-            "timestamp": "2026-12-19T07:00:00+02:00",
-            "real_price": 17.7575,
-            "pred_price": 16.97760772705078
-        },
-        {
-            "timestamp": "2026-12-19T08:00:00+02:00",
-            "real_price": 19.9675,
-            "pred_price": 23.232229232788086
-        },
-        {
-            "timestamp": "2026-12-19T09:00:00+02:00",
-            "real_price": 23.8,
-            "pred_price": 41.08234405517578
-        },
-        {
-            "timestamp": "2026-12-19T10:00:00+02:00",
-            "real_price": 26.877499999999998,
-            "pred_price": 28.84986686706543
-        },
-        {
-            "timestamp": "2026-12-19T11:00:00+02:00",
-            "real_price": 30.5625,
-            "pred_price": 29.513530731201172
-        },
-        {
-            "timestamp": "2026-12-19T12:00:00+02:00",
-            "real_price": 33.5775,
-            "pred_price": 24.184993743896484
-        },
-        {
-            "timestamp": "2026-12-19T13:00:00+02:00",
-            "real_price": 31.534999999999997,
-            "pred_price": 24.697019577026367
-        },
-        {
-            "timestamp": "2026-12-19T14:00:00+02:00",
-            "real_price": 34.7875,
-            "pred_price": 19.321117401123047
-        },
-        {
-            "timestamp": "2026-12-19T15:00:00+02:00",
-            "real_price": 44.052499999999995,
-            "pred_price": 19.893198013305664
-        },
-        {
-            "timestamp": "2026-12-19T16:00:00+02:00",
-            "real_price": 54.5,
-            "pred_price": 29.80957794189453
-        },
-        {
-            "timestamp": "2026-12-19T17:00:00+02:00",
-            "real_price": 61.394999999999996,
-            "pred_price": 32.59410858154297
-        },
-        {
-            "timestamp": "2026-12-19T18:00:00+02:00",
-            "real_price": 63.46,
-            "pred_price": 28.045610427856445
-        },
-        {
-            "timestamp": "2026-12-19T19:00:00+02:00",
-            "real_price": 61.91,
-            "pred_price": 21.255756378173828
-        },
-        {
-            "timestamp": "2026-12-19T20:00:00+02:00",
-            "real_price": 60.245000000000005,
-            "pred_price": 17.974519729614258
-        },
-        {
-            "timestamp": "2026-12-19T21:00:00+02:00",
-            "real_price": 60.3975,
-            "pred_price": 18.62407112121582
-        },
-        {
-            "timestamp": "2026-12-19T22:00:00+02:00",
-            "real_price": 61.405,
-            "pred_price": 21.722015380859375
-        },
-        {
-            "timestamp": "2026-12-19T23:00:00+02:00",
-            "real_price": 62.5075,
-            "pred_price": 22.353538513183594
-        },
-        {
             "timestamp": "2026-12-20T00:00:00+02:00",
             "real_price": 60.38,
-            "pred_price": 18.489761352539062
+            "pred_price": 35.60441970825195
         },
         {
             "timestamp": "2026-12-20T01:00:00+02:00",
             "real_price": 82.205,
-            "pred_price": 15.600171089172363
+            "pred_price": 32.784236907958984
         },
         {
             "timestamp": "2026-12-20T02:00:00+02:00",
             "real_price": 83.215,
-            "pred_price": 25.630287170410156
+            "pred_price": 38.39359664916992
         },
         {
             "timestamp": "2026-12-20T03:00:00+02:00",
             "real_price": 87.32249999999999,
-            "pred_price": 28.20220947265625
+            "pred_price": 41.83356475830078
         },
         {
             "timestamp": "2026-12-20T04:00:00+02:00",
             "real_price": 80.245,
-            "pred_price": 30.05940818786621
+            "pred_price": 45.79695510864258
         },
         {
             "timestamp": "2026-12-20T05:00:00+02:00",
             "real_price": 82.42,
-            "pred_price": 27.87253761291504
+            "pred_price": 32.98439407348633
         },
         {
             "timestamp": "2026-12-20T06:00:00+02:00",
             "real_price": 91.5375,
-            "pred_price": 28.563859939575195
+            "pred_price": 34.95425796508789
         },
         {
             "timestamp": "2026-12-20T07:00:00+02:00",
             "real_price": 103.5,
-            "pred_price": 33.418582916259766
+            "pred_price": 43.08742904663086
         },
         {
             "timestamp": "2026-12-20T08:00:00+02:00",
             "real_price": 106.9725,
-            "pred_price": 38.718204498291016
+            "pred_price": 49.178680419921875
         },
         {
             "timestamp": "2026-12-20T09:00:00+02:00",
             "real_price": 100.895,
-            "pred_price": 35.382713317871094
+            "pred_price": 44.50575637817383
         },
         {
             "timestamp": "2026-12-20T10:00:00+02:00",
             "real_price": 102.6875,
-            "pred_price": 47.127906799316406
+            "pred_price": 57.03348159790039
         },
         {
             "timestamp": "2026-12-20T11:00:00+02:00",
             "real_price": 100.115,
-            "pred_price": 64.7823486328125
+            "pred_price": 71.94014739990234
         },
         {
             "timestamp": "2026-12-20T12:00:00+02:00",
             "real_price": 103.3575,
-            "pred_price": 61.22665786743164
+            "pred_price": 69.14942169189453
         },
         {
             "timestamp": "2026-12-20T13:00:00+02:00",
             "real_price": 104.385,
-            "pred_price": 64.22742462158203
+            "pred_price": 73.18479919433594
         },
         {
             "timestamp": "2026-12-20T14:00:00+02:00",
             "real_price": 104.09,
-            "pred_price": 66.15923309326172
+            "pred_price": 76.11848449707031
         },
         {
             "timestamp": "2026-12-20T15:00:00+02:00",
             "real_price": 113.88,
-            "pred_price": 67.27934265136719
+            "pred_price": 77.87543487548828
         },
         {
             "timestamp": "2026-12-20T16:00:00+02:00",
             "real_price": 114.01,
-            "pred_price": 77.682861328125
+            "pred_price": 86.72869873046875
         },
         {
             "timestamp": "2026-12-20T17:00:00+02:00",
             "real_price": 114.945,
-            "pred_price": 79.23564147949219
+            "pred_price": 85.38851928710938
         },
         {
             "timestamp": "2026-12-20T18:00:00+02:00",
             "real_price": 112.605,
-            "pred_price": 75.61164855957031
+            "pred_price": 76.5165023803711
         },
         {
             "timestamp": "2026-12-20T19:00:00+02:00",
             "real_price": 111.41,
-            "pred_price": 77.31547546386719
+            "pred_price": 78.06170654296875
         },
         {
             "timestamp": "2026-12-20T20:00:00+02:00",
             "real_price": 108.60249999999999,
-            "pred_price": 70.44994354248047
+            "pred_price": 71.80197143554688
         },
         {
             "timestamp": "2026-12-20T21:00:00+02:00",
             "real_price": 98.3575,
-            "pred_price": 59.96757888793945
+            "pred_price": 58.44187545776367
         },
         {
             "timestamp": "2026-12-20T22:00:00+02:00",
             "real_price": 99.395,
-            "pred_price": 68.3327407836914
+            "pred_price": 71.46070861816406
         },
         {
             "timestamp": "2026-12-20T23:00:00+02:00",
@@ -928,483 +688,723 @@
         {
             "timestamp": "2026-12-25T17:00:00+02:00",
             "real_price": 11.93,
-            "pred_price": 3.2759358882904053
+            "pred_price": -5.731236457824707
         },
         {
             "timestamp": "2026-12-25T18:00:00+02:00",
             "real_price": 13.0075,
-            "pred_price": 5.243163585662842
+            "pred_price": -2.683375835418701
         },
         {
             "timestamp": "2026-12-25T19:00:00+02:00",
             "real_price": 13.625,
-            "pred_price": 4.899291038513184
+            "pred_price": -2.391451358795166
         },
         {
             "timestamp": "2026-12-25T20:00:00+02:00",
             "real_price": 13.2125,
-            "pred_price": 2.8155677318573
+            "pred_price": -0.6201934814453125
+        },
+        {
+            "timestamp": "2026-12-25T21:00:00+02:00",
+            "real_price": 13.2325,
+            "pred_price": -1.9560887813568115
+        },
+        {
+            "timestamp": "2026-12-25T22:00:00+02:00",
+            "real_price": 14.355,
+            "pred_price": -3.0499868392944336
+        },
+        {
+            "timestamp": "2026-12-25T23:00:00+02:00",
+            "real_price": 13.4625,
+            "pred_price": -4.889034748077393
+        },
+        {
+            "timestamp": "2026-12-26T00:00:00+02:00",
+            "real_price": 14.4875,
+            "pred_price": -4.999924182891846
+        },
+        {
+            "timestamp": "2026-12-26T01:00:00+02:00",
+            "real_price": 14.842500000000001,
+            "pred_price": -0.1317179650068283
+        },
+        {
+            "timestamp": "2026-12-26T02:00:00+02:00",
+            "real_price": 16.7575,
+            "pred_price": 0.16243906319141388
+        },
+        {
+            "timestamp": "2026-12-26T03:00:00+02:00",
+            "real_price": 15.829999999999998,
+            "pred_price": 0.37855076789855957
+        },
+        {
+            "timestamp": "2026-12-26T04:00:00+02:00",
+            "real_price": 14.702499999999999,
+            "pred_price": -2.7727365493774414
+        },
+        {
+            "timestamp": "2026-12-26T05:00:00+02:00",
+            "real_price": 14.575,
+            "pred_price": -1.4053171873092651
+        },
+        {
+            "timestamp": "2026-12-26T06:00:00+02:00",
+            "real_price": 15.7475,
+            "pred_price": 1.5257498025894165
+        },
+        {
+            "timestamp": "2026-12-26T07:00:00+02:00",
+            "real_price": 18.2,
+            "pred_price": 2.281250476837158
+        },
+        {
+            "timestamp": "2026-12-26T08:00:00+02:00",
+            "real_price": 18.7,
+            "pred_price": 7.644582271575928
+        },
+        {
+            "timestamp": "2026-12-26T09:00:00+02:00",
+            "real_price": 19.3175,
+            "pred_price": 24.35143280029297
+        },
+        {
+            "timestamp": "2026-12-26T10:00:00+02:00",
+            "real_price": 19.035,
+            "pred_price": 14.132162094116211
+        },
+        {
+            "timestamp": "2026-12-26T11:00:00+02:00",
+            "real_price": 19.009999999999998,
+            "pred_price": 8.886581420898438
+        },
+        {
+            "timestamp": "2026-12-26T12:00:00+02:00",
+            "real_price": 19.0075,
+            "pred_price": 8.793572425842285
+        },
+        {
+            "timestamp": "2026-12-26T13:00:00+02:00",
+            "real_price": 18.94,
+            "pred_price": 10.094215393066406
+        },
+        {
+            "timestamp": "2026-12-26T14:00:00+02:00",
+            "real_price": 19.365000000000002,
+            "pred_price": 8.434318542480469
+        },
+        {
+            "timestamp": "2026-12-26T15:00:00+02:00",
+            "real_price": 20.195,
+            "pred_price": 12.083606719970703
+        },
+        {
+            "timestamp": "2026-12-26T16:00:00+02:00",
+            "real_price": 20.002499999999998,
+            "pred_price": 12.516129493713379
+        },
+        {
+            "timestamp": "2026-12-26T17:00:00+02:00",
+            "real_price": 19.057499999999997,
+            "pred_price": 18.961162567138672
+        },
+        {
+            "timestamp": "2026-12-26T18:00:00+02:00",
+            "real_price": 17.7,
+            "pred_price": 21.16252326965332
+        },
+        {
+            "timestamp": "2026-12-26T19:00:00+02:00",
+            "real_price": 16.1175,
+            "pred_price": 17.211727142333984
+        },
+        {
+            "timestamp": "2026-12-26T20:00:00+02:00",
+            "real_price": 12.775,
+            "pred_price": 9.898088455200195
+        },
+        {
+            "timestamp": "2026-12-26T21:00:00+02:00",
+            "real_price": 11.6225,
+            "pred_price": 6.2476019859313965
+        },
+        {
+            "timestamp": "2026-12-26T22:00:00+02:00",
+            "real_price": 10.7375,
+            "pred_price": 4.2940192222595215
+        },
+        {
+            "timestamp": "2026-12-26T23:00:00+02:00",
+            "real_price": 6.532500000000001,
+            "pred_price": -1.0252741575241089
+        },
+        {
+            "timestamp": "2026-12-27T00:00:00+02:00",
+            "real_price": 2.3225000000000002,
+            "pred_price": -1.839486002922058
+        },
+        {
+            "timestamp": "2026-12-27T01:00:00+02:00",
+            "real_price": 0.1475,
+            "pred_price": -2.965327024459839
+        },
+        {
+            "timestamp": "2026-12-27T02:00:00+02:00",
+            "real_price": 0.0925,
+            "pred_price": -1.9733444452285767
+        },
+        {
+            "timestamp": "2026-12-27T03:00:00+02:00",
+            "real_price": 0.0075,
+            "pred_price": -4.240846633911133
+        },
+        {
+            "timestamp": "2026-12-27T04:00:00+02:00",
+            "real_price": 0.0125,
+            "pred_price": -4.792614936828613
+        },
+        {
+            "timestamp": "2026-12-27T05:00:00+02:00",
+            "real_price": 0.0075,
+            "pred_price": -3.952301502227783
+        },
+        {
+            "timestamp": "2026-12-27T06:00:00+02:00",
+            "real_price": 0.0025,
+            "pred_price": -3.606999635696411
+        },
+        {
+            "timestamp": "2026-12-27T07:00:00+02:00",
+            "real_price": 0.0,
+            "pred_price": -1.6063660383224487
+        },
+        {
+            "timestamp": "2026-12-27T08:00:00+02:00",
+            "real_price": 0.11,
+            "pred_price": -0.9610528349876404
+        },
+        {
+            "timestamp": "2026-12-27T09:00:00+02:00",
+            "real_price": 1.3875,
+            "pred_price": -1.6081606149673462
+        },
+        {
+            "timestamp": "2026-12-27T10:00:00+02:00",
+            "real_price": 1.995,
+            "pred_price": -1.2377244234085083
+        },
+        {
+            "timestamp": "2026-12-27T11:00:00+02:00",
+            "real_price": 2.0,
+            "pred_price": 0.018791910260915756
+        },
+        {
+            "timestamp": "2026-12-27T12:00:00+02:00",
+            "real_price": 2.2975,
+            "pred_price": 0.08346590399742126
+        },
+        {
+            "timestamp": "2026-12-27T13:00:00+02:00",
+            "real_price": 2.545,
+            "pred_price": 1.470996379852295
+        },
+        {
+            "timestamp": "2026-12-27T14:00:00+02:00",
+            "real_price": 2.5575,
+            "pred_price": 2.7487478256225586
+        },
+        {
+            "timestamp": "2026-12-27T15:00:00+02:00",
+            "real_price": 2.125,
+            "pred_price": 3.4276115894317627
+        },
+        {
+            "timestamp": "2026-12-27T16:00:00+02:00",
+            "real_price": 1.99,
+            "pred_price": 3.4092862606048584
+        },
+        {
+            "timestamp": "2026-12-27T17:00:00+02:00",
+            "real_price": 1.825,
+            "pred_price": 3.04970121383667
+        },
+        {
+            "timestamp": "2026-12-27T18:00:00+02:00",
+            "real_price": 1.615,
+            "pred_price": 4.5564775466918945
+        },
+        {
+            "timestamp": "2026-12-27T19:00:00+02:00",
+            "real_price": 1.995,
+            "pred_price": 4.298713207244873
+        },
+        {
+            "timestamp": "2026-12-27T20:00:00+02:00",
+            "real_price": 1.9975,
+            "pred_price": 4.7807111740112305
         }
     ],
     "forecast": [
         {
-            "timestamp": "2026-12-25T21:00:00+02:00",
-            "pred_price": 1.4111607074737549,
-            "real_price": 13.2325,
-            "wind_forecast": 6278.8,
-            "consumption_forecast": 10796.6,
-            "temp_helsinki": 4.1,
-            "residual_demand": 366.85384615384646
-        },
-        {
-            "timestamp": "2026-12-25T22:00:00+02:00",
-            "pred_price": -0.26209592819213867,
-            "real_price": 14.355,
-            "wind_forecast": 6045.1,
-            "consumption_forecast": 10817.0,
-            "temp_helsinki": 4.1,
-            "residual_demand": 620.9538461538468
-        },
-        {
-            "timestamp": "2026-12-25T23:00:00+02:00",
-            "pred_price": 0.15932516753673553,
-            "real_price": 13.4625,
-            "wind_forecast": 5639.625,
-            "consumption_forecast": 10622.65,
-            "temp_helsinki": 4.0,
-            "residual_demand": 832.078846153845
-        },
-        {
-            "timestamp": "2026-12-26T00:00:00+02:00",
-            "pred_price": -0.7718405723571777,
-            "real_price": 14.4875,
-            "wind_forecast": 5071.15,
-            "consumption_forecast": 10334.6,
-            "temp_helsinki": 3.9,
-            "residual_demand": 1112.503846153848
-        },
-        {
-            "timestamp": "2026-12-26T01:00:00+02:00",
-            "pred_price": 1.7767754793167114,
-            "real_price": 14.842500000000001,
-            "wind_forecast": 4443.275,
-            "consumption_forecast": 10088.4,
-            "temp_helsinki": 3.9,
-            "residual_demand": 1494.1788461538472
-        },
-        {
-            "timestamp": "2026-12-26T02:00:00+02:00",
-            "pred_price": 2.358063220977783,
-            "real_price": 16.7575,
-            "wind_forecast": 3880.1,
-            "consumption_forecast": 9864.7,
-            "temp_helsinki": 4.0,
-            "residual_demand": 1833.6538461538476
-        },
-        {
-            "timestamp": "2026-12-26T03:00:00+02:00",
-            "pred_price": 10.26759147644043,
-            "real_price": 15.829999999999998,
-            "wind_forecast": 3431.225,
-            "consumption_forecast": 9762.45,
-            "temp_helsinki": 4.1,
-            "residual_demand": 2180.2788461538476
-        },
-        {
-            "timestamp": "2026-12-26T04:00:00+02:00",
-            "pred_price": 10.985994338989258,
-            "real_price": 14.702499999999999,
-            "wind_forecast": 3042.75,
-            "consumption_forecast": 9708.650000000001,
-            "temp_helsinki": 4.1,
-            "residual_demand": 2514.9538461538477
-        },
-        {
-            "timestamp": "2026-12-26T05:00:00+02:00",
-            "pred_price": 13.320348739624023,
-            "real_price": 14.575,
-            "wind_forecast": 2708.125,
-            "consumption_forecast": 9736.35,
-            "temp_helsinki": 4.2,
-            "residual_demand": 2877.2788461538466
-        },
-        {
-            "timestamp": "2026-12-26T06:00:00+02:00",
-            "pred_price": 14.838595390319824,
-            "real_price": 15.7475,
-            "wind_forecast": 2517.775,
-            "consumption_forecast": 9863.8,
-            "temp_helsinki": 4.2,
-            "residual_demand": 3195.078846153845
-        },
-        {
-            "timestamp": "2026-12-26T07:00:00+02:00",
-            "pred_price": 16.876384735107422,
-            "real_price": 18.2,
-            "wind_forecast": 2424.925,
-            "consumption_forecast": 9940.625,
-            "temp_helsinki": 4.4,
-            "residual_demand": 3364.753846153846
-        },
-        {
-            "timestamp": "2026-12-26T08:00:00+02:00",
-            "pred_price": 25.417068481445312,
-            "real_price": 18.7,
-            "wind_forecast": 2408.7250000000004,
-            "consumption_forecast": 10092.65,
-            "temp_helsinki": 4.5,
-            "residual_demand": 3532.9788461538456
-        },
-        {
-            "timestamp": "2026-12-26T09:00:00+02:00",
-            "pred_price": 26.262989044189453,
-            "real_price": 19.3175,
-            "wind_forecast": 2535.5,
-            "consumption_forecast": 10231.475,
-            "temp_helsinki": 4.5,
-            "residual_demand": 3545.0288461538466
-        },
-        {
-            "timestamp": "2026-12-26T10:00:00+02:00",
-            "pred_price": 23.25422477722168,
-            "real_price": 19.035,
-            "wind_forecast": 2783.5,
-            "consumption_forecast": 10363.4,
-            "temp_helsinki": 4.7,
-            "residual_demand": 3428.953846153846
-        },
-        {
-            "timestamp": "2026-12-26T11:00:00+02:00",
-            "pred_price": 22.821378707885742,
-            "real_price": 19.009999999999998,
-            "wind_forecast": 2999.275,
-            "consumption_forecast": 10447.349999999999,
-            "temp_helsinki": 4.8,
-            "residual_demand": 3296.1288461538443
-        },
-        {
-            "timestamp": "2026-12-26T12:00:00+02:00",
-            "pred_price": 19.954301834106445,
-            "real_price": 19.0075,
-            "wind_forecast": 3107.225,
-            "consumption_forecast": 10437.4,
-            "temp_helsinki": 4.8,
-            "residual_demand": 3176.128846153846
-        },
-        {
-            "timestamp": "2026-12-26T13:00:00+02:00",
-            "pred_price": 19.703781127929688,
-            "real_price": 18.94,
-            "wind_forecast": 3198.575,
-            "consumption_forecast": 10481.075,
-            "temp_helsinki": 4.8,
-            "residual_demand": 3131.553846153847
-        },
-        {
-            "timestamp": "2026-12-26T14:00:00+02:00",
-            "pred_price": 19.630598068237305,
-            "real_price": 19.365000000000002,
-            "wind_forecast": 3292.0,
-            "consumption_forecast": 10500.7,
-            "temp_helsinki": 4.8,
-            "residual_demand": 3057.753846153847
-        },
-        {
-            "timestamp": "2026-12-26T15:00:00+02:00",
-            "pred_price": 20.4576416015625,
-            "real_price": 20.195,
-            "wind_forecast": 3356.725,
-            "consumption_forecast": 10559.8,
-            "temp_helsinki": 4.7,
-            "residual_demand": 3052.128846153846
-        },
-        {
-            "timestamp": "2026-12-26T16:00:00+02:00",
-            "pred_price": 22.306459426879883,
-            "real_price": 20.002499999999998,
-            "wind_forecast": 3441.375,
-            "consumption_forecast": 10690.05,
-            "temp_helsinki": 4.7,
-            "residual_demand": 3097.7288461538456
-        },
-        {
-            "timestamp": "2026-12-26T17:00:00+02:00",
-            "pred_price": 23.656694412231445,
-            "real_price": 19.057499999999997,
-            "wind_forecast": 3551.875,
-            "consumption_forecast": 10803.75,
-            "temp_helsinki": 4.7,
-            "residual_demand": 3100.9288461538463
-        },
-        {
-            "timestamp": "2026-12-26T18:00:00+02:00",
-            "pred_price": 24.86578369140625,
-            "real_price": 17.7,
-            "wind_forecast": 3770.85,
-            "consumption_forecast": 10802.5,
-            "temp_helsinki": 4.7,
-            "residual_demand": 2880.703846153847
-        },
-        {
-            "timestamp": "2026-12-26T19:00:00+02:00",
-            "pred_price": 21.004119873046875,
-            "real_price": 16.1175,
-            "wind_forecast": 4018.725,
-            "consumption_forecast": 10760.05,
-            "temp_helsinki": 4.7,
-            "residual_demand": 2590.378846153846
-        },
-        {
-            "timestamp": "2026-12-26T20:00:00+02:00",
-            "pred_price": 12.231684684753418,
-            "real_price": 12.775,
-            "wind_forecast": 4321.175,
-            "consumption_forecast": 10544.9,
-            "temp_helsinki": 4.8,
-            "residual_demand": 2072.7788461538457
-        },
-        {
-            "timestamp": "2026-12-26T21:00:00+02:00",
-            "pred_price": 6.659211158752441,
-            "real_price": 11.6225,
-            "wind_forecast": 4804.35,
-            "consumption_forecast": 10220.8,
-            "temp_helsinki": 4.7,
-            "residual_demand": 1265.503846153846
-        },
-        {
-            "timestamp": "2026-12-26T22:00:00+02:00",
-            "pred_price": 1.9098325967788696,
-            "real_price": 10.7375,
-            "wind_forecast": 5346.525,
-            "consumption_forecast": 10345.8,
-            "temp_helsinki": 4.8,
-            "residual_demand": 848.3288461538468
-        },
-        {
-            "timestamp": "2026-12-26T23:00:00+02:00",
-            "pred_price": -0.04773478955030441,
-            "real_price": 6.532500000000001,
-            "wind_forecast": 5741.75,
-            "consumption_forecast": 10287.8,
-            "temp_helsinki": 4.8,
-            "residual_demand": 395.10384615384464
-        },
-        {
-            "timestamp": "2026-12-27T00:00:00+02:00",
-            "pred_price": -1.8255797624588013,
-            "real_price": 2.3225000000000002,
-            "wind_forecast": 5974.175,
-            "consumption_forecast": 10083.175,
-            "temp_helsinki": 4.9,
-            "residual_demand": -41.94615384615463
-        },
-        {
-            "timestamp": "2026-12-27T01:00:00+02:00",
-            "pred_price": -2.9394726753234863,
-            "real_price": null,
-            "wind_forecast": 6561.3,
-            "consumption_forecast": 9859.150000000001,
-            "temp_helsinki": 5.0,
-            "residual_demand": -853.0961538461524
-        },
-        {
-            "timestamp": "2026-12-27T02:00:00+02:00",
-            "pred_price": -2.0946617126464844,
-            "real_price": null,
-            "wind_forecast": 6824.5,
-            "consumption_forecast": 9706.85,
-            "temp_helsinki": 5.1,
-            "residual_demand": -1268.5961538461543
-        },
-        {
-            "timestamp": "2026-12-27T03:00:00+02:00",
-            "pred_price": -1.7243119478225708,
-            "real_price": null,
-            "wind_forecast": 7007.05,
-            "consumption_forecast": 9614.95,
-            "temp_helsinki": 5.2,
-            "residual_demand": -1543.0461538461532
-        },
-        {
-            "timestamp": "2026-12-27T04:00:00+02:00",
-            "pred_price": -1.4511018991470337,
-            "real_price": null,
-            "wind_forecast": 7147.075,
-            "consumption_forecast": 9589.15,
-            "temp_helsinki": 5.1,
-            "residual_demand": -1708.871153846154
-        },
-        {
-            "timestamp": "2026-12-27T05:00:00+02:00",
-            "pred_price": -3.1954538822174072,
-            "real_price": null,
-            "wind_forecast": 7245.9,
-            "consumption_forecast": 9643.45,
-            "temp_helsinki": 5.0,
-            "residual_demand": -1753.3961538461517
-        },
-        {
-            "timestamp": "2026-12-27T06:00:00+02:00",
-            "pred_price": -2.6633267402648926,
-            "real_price": null,
-            "wind_forecast": 7323.875,
-            "consumption_forecast": 9797.75,
-            "temp_helsinki": 4.9,
-            "residual_demand": -1677.0711538461546
-        },
-        {
-            "timestamp": "2026-12-27T07:00:00+02:00",
-            "pred_price": -0.3232387602329254,
-            "real_price": null,
-            "wind_forecast": 7386.45,
-            "consumption_forecast": 9911.25,
-            "temp_helsinki": 4.9,
-            "residual_demand": -1626.1461538461535
-        },
-        {
-            "timestamp": "2026-12-27T08:00:00+02:00",
-            "pred_price": 0.15426212549209595,
-            "real_price": null,
-            "wind_forecast": 7434.075,
-            "consumption_forecast": 10080.55,
-            "temp_helsinki": 4.8,
-            "residual_demand": -1504.4711538461543
-        },
-        {
-            "timestamp": "2026-12-27T09:00:00+02:00",
-            "pred_price": 1.250411033630371,
-            "real_price": null,
-            "wind_forecast": 7480.825,
-            "consumption_forecast": 10210.7,
-            "temp_helsinki": 4.7,
-            "residual_demand": -1421.0711538461528
-        },
-        {
-            "timestamp": "2026-12-27T10:00:00+02:00",
-            "pred_price": 1.9432179927825928,
-            "real_price": null,
-            "wind_forecast": 7507.5,
-            "consumption_forecast": 10331.650000000001,
-            "temp_helsinki": 4.7,
-            "residual_demand": -1326.7961538461532
-        },
-        {
-            "timestamp": "2026-12-27T11:00:00+02:00",
-            "pred_price": 1.6125187873840332,
-            "real_price": null,
-            "wind_forecast": 7521.924999999999,
-            "consumption_forecast": 10458.25,
-            "temp_helsinki": 4.7,
-            "residual_demand": -1215.5211538461535
-        },
-        {
-            "timestamp": "2026-12-27T12:00:00+02:00",
-            "pred_price": 1.6927778720855713,
-            "real_price": null,
-            "wind_forecast": 7543.225,
-            "consumption_forecast": 10507.9,
-            "temp_helsinki": 4.7,
-            "residual_demand": -1187.9711538461543
-        },
-        {
-            "timestamp": "2026-12-27T13:00:00+02:00",
-            "pred_price": 2.4493651390075684,
-            "real_price": null,
-            "wind_forecast": 7561.425,
-            "consumption_forecast": 10543.05,
-            "temp_helsinki": 4.5,
-            "residual_demand": -1171.671153846155
-        },
-        {
-            "timestamp": "2026-12-27T14:00:00+02:00",
-            "pred_price": 2.5219380855560303,
-            "real_price": null,
-            "wind_forecast": 7556.075,
-            "consumption_forecast": 10502.9,
-            "temp_helsinki": 4.4,
-            "residual_demand": -1206.1711538461532
-        },
-        {
-            "timestamp": "2026-12-27T15:00:00+02:00",
-            "pred_price": 2.138843297958374,
-            "real_price": null,
-            "wind_forecast": 7487.15,
-            "consumption_forecast": 10580.85,
-            "temp_helsinki": 4.1,
-            "residual_demand": -1057.246153846152
-        },
-        {
-            "timestamp": "2026-12-27T16:00:00+02:00",
-            "pred_price": 2.7084383964538574,
-            "real_price": null,
-            "wind_forecast": 7325.85,
-            "consumption_forecast": 10732.45,
-            "temp_helsinki": 4.0,
-            "residual_demand": -744.3461538461524
-        },
-        {
-            "timestamp": "2026-12-27T17:00:00+02:00",
-            "pred_price": 2.7819628715515137,
-            "real_price": null,
-            "wind_forecast": 7070.275,
-            "consumption_forecast": 10792.75,
-            "temp_helsinki": 3.9,
-            "residual_demand": -428.47115384615245
-        },
-        {
-            "timestamp": "2026-12-27T18:00:00+02:00",
-            "pred_price": 3.632730007171631,
-            "real_price": null,
-            "wind_forecast": 6654.8,
-            "consumption_forecast": 10731.35,
-            "temp_helsinki": 3.9,
-            "residual_demand": -74.39615384615354
-        },
-        {
-            "timestamp": "2026-12-27T19:00:00+02:00",
-            "pred_price": 4.7720947265625,
-            "real_price": null,
-            "wind_forecast": 6084.45,
-            "consumption_forecast": 10671.275,
-            "temp_helsinki": 3.8,
-            "residual_demand": 435.8788461538461
-        },
-        {
-            "timestamp": "2026-12-27T20:00:00+02:00",
-            "pred_price": 2.3984055519104004,
-            "real_price": null,
-            "wind_forecast": 6194.825,
-            "consumption_forecast": 10524.7,
-            "temp_helsinki": 3.6,
-            "residual_demand": 178.9288461538472
-        },
-        {
             "timestamp": "2026-12-27T21:00:00+02:00",
-            "pred_price": 1.4375653266906738,
-            "real_price": null,
-            "wind_forecast": 6316.05,
-            "consumption_forecast": 10342.05,
-            "temp_helsinki": 3.7,
-            "residual_demand": -124.94615384615463
+            "pred_price": 2.7172677516937256,
+            "real_price": 1.9925,
+            "wind_forecast": 5932.075,
+            "consumption_forecast": 10919.5,
+            "temp_helsinki": 4.1,
+            "residual_demand": 797.4925000000003
         },
         {
             "timestamp": "2026-12-27T22:00:00+02:00",
-            "pred_price": 1.0151879787445068,
-            "real_price": null,
-            "wind_forecast": 6436.875,
-            "consumption_forecast": 10378.9,
-            "temp_helsinki": 4.1,
-            "residual_demand": -208.921153846155
+            "pred_price": 1.450456142425537,
+            "real_price": 2.195,
+            "wind_forecast": 6299.325,
+            "consumption_forecast": 10906.325,
+            "temp_helsinki": 4.8,
+            "residual_demand": 417.067500000001
         },
         {
             "timestamp": "2026-12-27T23:00:00+02:00",
-            "pred_price": -0.3535599708557129,
-            "real_price": null,
-            "wind_forecast": 6463.0,
-            "consumption_forecast": 10254.2,
+            "pred_price": 0.2547168731689453,
+            "real_price": 2.4875,
+            "wind_forecast": 5998.7,
+            "consumption_forecast": 10731.95,
+            "temp_helsinki": 5.2,
+            "residual_demand": 543.317500000001
+        },
+        {
+            "timestamp": "2026-12-28T00:00:00+02:00",
+            "pred_price": 0.7727518677711487,
+            "real_price": 2.72,
+            "wind_forecast": 5654.275,
+            "consumption_forecast": 10433.45,
+            "temp_helsinki": 5.1,
+            "residual_demand": 589.2425000000003
+        },
+        {
+            "timestamp": "2026-12-28T01:00:00+02:00",
+            "pred_price": -1.4683985710144043,
+            "real_price": 4.7475000000000005,
+            "wind_forecast": 5832.225,
+            "consumption_forecast": 10166.95,
+            "temp_helsinki": 4.0,
+            "residual_demand": 144.79249999999956
+        },
+        {
+            "timestamp": "2026-12-28T02:00:00+02:00",
+            "pred_price": 0.3795738220214844,
+            "real_price": 5.09,
+            "wind_forecast": 6078.325,
+            "consumption_forecast": 10007.45,
+            "temp_helsinki": 4.2,
+            "residual_demand": -260.807499999999
+        },
+        {
+            "timestamp": "2026-12-28T03:00:00+02:00",
+            "pred_price": 1.4327462911605835,
+            "real_price": 4.4775,
+            "wind_forecast": 6163.65,
+            "consumption_forecast": 9999.15,
+            "temp_helsinki": 4.4,
+            "residual_demand": -354.4325000000008
+        },
+        {
+            "timestamp": "2026-12-28T04:00:00+02:00",
+            "pred_price": 1.1194885969161987,
+            "real_price": 4.855,
+            "wind_forecast": 6177.425,
+            "consumption_forecast": 10054.65,
             "temp_helsinki": 4.8,
-            "residual_demand": -359.7461538461539
+            "residual_demand": -312.70750000000044
+        },
+        {
+            "timestamp": "2026-12-28T05:00:00+02:00",
+            "pred_price": 2.4007418155670166,
+            "real_price": 4.9275,
+            "wind_forecast": 6074.174999999999,
+            "consumption_forecast": 10212.35,
+            "temp_helsinki": 4.9,
+            "residual_demand": -51.75749999999789
+        },
+        {
+            "timestamp": "2026-12-28T06:00:00+02:00",
+            "pred_price": 1.107717514038086,
+            "real_price": 6.0275,
+            "wind_forecast": 5981.625,
+            "consumption_forecast": 10611.85,
+            "temp_helsinki": 4.6,
+            "residual_demand": 440.2925000000014
+        },
+        {
+            "timestamp": "2026-12-28T07:00:00+02:00",
+            "pred_price": 4.270193576812744,
+            "real_price": 9.155000000000001,
+            "wind_forecast": 5840.65,
+            "consumption_forecast": 10883.375,
+            "temp_helsinki": 4.8,
+            "residual_demand": 852.7924999999996
+        },
+        {
+            "timestamp": "2026-12-28T08:00:00+02:00",
+            "pred_price": 12.282670021057129,
+            "real_price": 15.120000000000001,
+            "wind_forecast": 5794.225,
+            "consumption_forecast": 11174.15,
+            "temp_helsinki": 4.6,
+            "residual_demand": 1189.9924999999985
+        },
+        {
+            "timestamp": "2026-12-28T09:00:00+02:00",
+            "pred_price": 15.03538990020752,
+            "real_price": 23.4425,
+            "wind_forecast": 5638.325,
+            "consumption_forecast": 11276.650000000001,
+            "temp_helsinki": 4.6,
+            "residual_demand": 1448.3925000000017
+        },
+        {
+            "timestamp": "2026-12-28T10:00:00+02:00",
+            "pred_price": 15.139242172241211,
+            "real_price": 24.62,
+            "wind_forecast": 5474.05,
+            "consumption_forecast": 11326.5,
+            "temp_helsinki": 4.5,
+            "residual_demand": 1661.3174999999992
+        },
+        {
+            "timestamp": "2026-12-28T11:00:00+02:00",
+            "pred_price": 15.215868949890137,
+            "real_price": 24.575,
+            "wind_forecast": 5362.55,
+            "consumption_forecast": 11299.65,
+            "temp_helsinki": 4.3,
+            "residual_demand": 1730.0175
+        },
+        {
+            "timestamp": "2026-12-28T12:00:00+02:00",
+            "pred_price": 10.659034729003906,
+            "real_price": 25.0375,
+            "wind_forecast": 5247.525,
+            "consumption_forecast": 11355.1,
+            "temp_helsinki": 4.1,
+            "residual_demand": 1904.6425
+        },
+        {
+            "timestamp": "2026-12-28T13:00:00+02:00",
+            "pred_price": 7.323101043701172,
+            "real_price": 25.32,
+            "wind_forecast": 5067.675,
+            "consumption_forecast": 11352.5,
+            "temp_helsinki": 3.9,
+            "residual_demand": 2084.0424999999996
+        },
+        {
+            "timestamp": "2026-12-28T14:00:00+02:00",
+            "pred_price": 7.646806716918945,
+            "real_price": 24.105,
+            "wind_forecast": 4888.25,
+            "consumption_forecast": 11363.95,
+            "temp_helsinki": 3.9,
+            "residual_demand": 2283.7175000000025
+        },
+        {
+            "timestamp": "2026-12-28T15:00:00+02:00",
+            "pred_price": 5.906899929046631,
+            "real_price": 28.5975,
+            "wind_forecast": 4802.05,
+            "consumption_forecast": 11439.525,
+            "temp_helsinki": 3.9,
+            "residual_demand": 2447.5424999999996
+        },
+        {
+            "timestamp": "2026-12-28T16:00:00+02:00",
+            "pred_price": 7.067129611968994,
+            "real_price": 30.6925,
+            "wind_forecast": 4779.625,
+            "consumption_forecast": 11501.625,
+            "temp_helsinki": 4.1,
+            "residual_demand": 2532.067500000001
+        },
+        {
+            "timestamp": "2026-12-28T17:00:00+02:00",
+            "pred_price": 16.306957244873047,
+            "real_price": 30.615,
+            "wind_forecast": 4706.025,
+            "consumption_forecast": 11549.45,
+            "temp_helsinki": 3.9,
+            "residual_demand": 2653.4925000000003
+        },
+        {
+            "timestamp": "2026-12-28T18:00:00+02:00",
+            "pred_price": 19.323139190673828,
+            "real_price": 30.2575,
+            "wind_forecast": 4527.125,
+            "consumption_forecast": 11489.775,
+            "temp_helsinki": 3.9,
+            "residual_demand": 2772.7175000000007
+        },
+        {
+            "timestamp": "2026-12-28T19:00:00+02:00",
+            "pred_price": 22.014158248901367,
+            "real_price": 30.159999999999997,
+            "wind_forecast": 4298.425,
+            "consumption_forecast": 11365.25,
+            "temp_helsinki": 3.5,
+            "residual_demand": 2876.8925
+        },
+        {
+            "timestamp": "2026-12-28T20:00:00+02:00",
+            "pred_price": 18.542522430419922,
+            "real_price": 27.2875,
+            "wind_forecast": 4136.775,
+            "consumption_forecast": 11190.25,
+            "temp_helsinki": 3.5,
+            "residual_demand": 2863.5424999999996
+        },
+        {
+            "timestamp": "2026-12-28T21:00:00+02:00",
+            "pred_price": 14.624369621276855,
+            "real_price": 25.235,
+            "wind_forecast": 3949.075,
+            "consumption_forecast": 10900.9,
+            "temp_helsinki": 3.4,
+            "residual_demand": 2761.8925
+        },
+        {
+            "timestamp": "2026-12-28T22:00:00+02:00",
+            "pred_price": 16.778621673583984,
+            "real_price": 25.6375,
+            "wind_forecast": 3691.825,
+            "consumption_forecast": 10886.725,
+            "temp_helsinki": 3.6,
+            "residual_demand": 3004.9675000000007
+        },
+        {
+            "timestamp": "2026-12-28T23:00:00+02:00",
+            "pred_price": 19.785293579101562,
+            "real_price": 23.835,
+            "wind_forecast": 3416.4,
+            "consumption_forecast": 10703.45,
+            "temp_helsinki": 3.5,
+            "residual_demand": 3097.1175000000003
+        },
+        {
+            "timestamp": "2026-12-29T00:00:00+02:00",
+            "pred_price": 7.970997333526611,
+            "real_price": 19.2625,
+            "wind_forecast": 3196.475,
+            "consumption_forecast": 10375.7,
+            "temp_helsinki": 3.2,
+            "residual_demand": 2989.2925000000014
+        },
+        {
+            "timestamp": "2026-12-29T01:00:00+02:00",
+            "pred_price": 12.676727294921875,
+            "real_price": null,
+            "wind_forecast": 3018.0,
+            "consumption_forecast": 10251.75,
+            "temp_helsinki": 3.2,
+            "residual_demand": 3043.8175
+        },
+        {
+            "timestamp": "2026-12-29T02:00:00+02:00",
+            "pred_price": 14.236250877380371,
+            "real_price": null,
+            "wind_forecast": 2894.575,
+            "consumption_forecast": 10159.6,
+            "temp_helsinki": 3.0,
+            "residual_demand": 3075.0925000000007
+        },
+        {
+            "timestamp": "2026-12-29T03:00:00+02:00",
+            "pred_price": 15.365806579589844,
+            "real_price": null,
+            "wind_forecast": 2815.75,
+            "consumption_forecast": 10115.349999999999,
+            "temp_helsinki": 3.0,
+            "residual_demand": 3109.6674999999987
+        },
+        {
+            "timestamp": "2026-12-29T04:00:00+02:00",
+            "pred_price": 16.933542251586914,
+            "real_price": null,
+            "wind_forecast": 2726.35,
+            "consumption_forecast": 10140.075,
+            "temp_helsinki": 2.9,
+            "residual_demand": 3223.7925000000014
+        },
+        {
+            "timestamp": "2026-12-29T05:00:00+02:00",
+            "pred_price": 18.32353401184082,
+            "real_price": null,
+            "wind_forecast": 2613.95,
+            "consumption_forecast": 10265.85,
+            "temp_helsinki": 2.7,
+            "residual_demand": 3461.9675000000007
+        },
+        {
+            "timestamp": "2026-12-29T06:00:00+02:00",
+            "pred_price": 28.659988403320312,
+            "real_price": null,
+            "wind_forecast": 2540.15,
+            "consumption_forecast": 10630.1,
+            "temp_helsinki": 2.6,
+            "residual_demand": 3900.0175
+        },
+        {
+            "timestamp": "2026-12-29T07:00:00+02:00",
+            "pred_price": 35.512596130371094,
+            "real_price": null,
+            "wind_forecast": 2485.6,
+            "consumption_forecast": 10895.075,
+            "temp_helsinki": 2.5,
+            "residual_demand": 4219.542500000001
+        },
+        {
+            "timestamp": "2026-12-29T08:00:00+02:00",
+            "pred_price": 49.15355682373047,
+            "real_price": null,
+            "wind_forecast": 2393.375,
+            "consumption_forecast": 11143.475,
+            "temp_helsinki": 2.4,
+            "residual_demand": 4560.1675000000005
+        },
+        {
+            "timestamp": "2026-12-29T09:00:00+02:00",
+            "pred_price": 55.709922790527344,
+            "real_price": null,
+            "wind_forecast": 2282.35,
+            "consumption_forecast": 11231.35,
+            "temp_helsinki": 2.4,
+            "residual_demand": 4759.067500000001
+        },
+        {
+            "timestamp": "2026-12-29T10:00:00+02:00",
+            "pred_price": 62.52182388305664,
+            "real_price": null,
+            "wind_forecast": 2203.7,
+            "consumption_forecast": 11200.2,
+            "temp_helsinki": 2.4,
+            "residual_demand": 4806.517500000001
+        },
+        {
+            "timestamp": "2026-12-29T11:00:00+02:00",
+            "pred_price": 60.902618408203125,
+            "real_price": null,
+            "wind_forecast": 2107.05,
+            "consumption_forecast": 11240.25,
+            "temp_helsinki": 2.3,
+            "residual_demand": 4940.0675
+        },
+        {
+            "timestamp": "2026-12-29T12:00:00+02:00",
+            "pred_price": 67.7757568359375,
+            "real_price": null,
+            "wind_forecast": 1986.025,
+            "consumption_forecast": 11267.7,
+            "temp_helsinki": 3.7,
+            "residual_demand": 5078.3675
+        },
+        {
+            "timestamp": "2026-12-29T13:00:00+02:00",
+            "pred_price": 66.14176177978516,
+            "real_price": null,
+            "wind_forecast": 1907.0,
+            "consumption_forecast": 11197.1,
+            "temp_helsinki": 4.0,
+            "residual_demand": 5086.4175000000005
+        },
+        {
+            "timestamp": "2026-12-29T14:00:00+02:00",
+            "pred_price": 63.34075927734375,
+            "real_price": null,
+            "wind_forecast": 1833.775,
+            "consumption_forecast": 11179.6,
+            "temp_helsinki": 3.9,
+            "residual_demand": 5148.5675
+        },
+        {
+            "timestamp": "2026-12-29T15:00:00+02:00",
+            "pred_price": 75.22004699707031,
+            "real_price": null,
+            "wind_forecast": 1737.025,
+            "consumption_forecast": 11283.400000000001,
+            "temp_helsinki": 3.5,
+            "residual_demand": 5356.442500000001
+        },
+        {
+            "timestamp": "2026-12-29T16:00:00+02:00",
+            "pred_price": 76.2699203491211,
+            "real_price": null,
+            "wind_forecast": 1664.0,
+            "consumption_forecast": 11399.35,
+            "temp_helsinki": 3.4,
+            "residual_demand": 5545.4175000000005
+        },
+        {
+            "timestamp": "2026-12-29T17:00:00+02:00",
+            "pred_price": 77.34529876708984,
+            "real_price": null,
+            "wind_forecast": 1577.775,
+            "consumption_forecast": 11452.65,
+            "temp_helsinki": 3.4,
+            "residual_demand": 5684.942499999999
+        },
+        {
+            "timestamp": "2026-12-29T18:00:00+02:00",
+            "pred_price": 80.97892761230469,
+            "real_price": null,
+            "wind_forecast": 1457.7,
+            "consumption_forecast": 11376.099999999999,
+            "temp_helsinki": 3.1,
+            "residual_demand": 5728.467499999999
+        },
+        {
+            "timestamp": "2026-12-29T19:00:00+02:00",
+            "pred_price": 94.08786010742188,
+            "real_price": null,
+            "wind_forecast": 1347.775,
+            "consumption_forecast": 11430.0,
+            "temp_helsinki": 2.7,
+            "residual_demand": 5892.2925
+        },
+        {
+            "timestamp": "2026-12-29T20:00:00+02:00",
+            "pred_price": 88.89945220947266,
+            "real_price": null,
+            "wind_forecast": 1074.675,
+            "consumption_forecast": 11237.875,
+            "temp_helsinki": 2.4,
+            "residual_demand": 5973.2675
+        },
+        {
+            "timestamp": "2026-12-29T21:00:00+02:00",
+            "pred_price": 83.03421783447266,
+            "real_price": null,
+            "wind_forecast": 902.9,
+            "consumption_forecast": 10972.3,
+            "temp_helsinki": 2.4,
+            "residual_demand": 5879.4675
+        },
+        {
+            "timestamp": "2026-12-29T22:00:00+02:00",
+            "pred_price": 74.68315124511719,
+            "real_price": null,
+            "wind_forecast": 869.0,
+            "consumption_forecast": 10966.75,
+            "temp_helsinki": 2.8,
+            "residual_demand": 5907.8175
+        },
+        {
+            "timestamp": "2026-12-29T23:00:00+02:00",
+            "pred_price": 62.580692291259766,
+            "real_price": null,
+            "wind_forecast": 843.2,
+            "consumption_forecast": 10782.1,
+            "temp_helsinki": 2.9,
+            "residual_demand": 5748.967500000001
         }
     ]
 }
